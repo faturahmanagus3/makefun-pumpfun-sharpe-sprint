@@ -35,10 +35,6 @@ const DUMP_MIN_AGE_SLOTS = 25;
 const DUMP_MAX_AGE_SLOTS = 50;
 /** Since the dump's low, price may not have made a new low beyond this. */
 const NEW_LOW_TOLERANCE = 0.01;
-/** The bounce must have begun: the latest price sits at least this far
- *  above the post-dump low. Most stopped trades were dumps resuming within
- *  ~40 slots of entry; a low that has already lifted filters many out. */
-const MIN_BOUNCE_OFF_LOW = 0.02;
 /** Since the whale sell, sell volume may exceed buy volume by at most this
  *  factor: the dump must be getting absorbed, not joined. */
 const MAX_POST_DUMP_SELL_RATIO = 1.6;
